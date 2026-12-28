@@ -1,0 +1,25 @@
+# Day 2 – Software Installation and Environment Setup
+
+### 1. Introduction
+On Day 2 of Challenge 61 – MATLAB and Simulink Student Competitions, organized by MathWorks, I focused on setting up the programming environment required for upcoming practical activities.
+
+### 2. Understanding Software Tools
+I learned about the importance of different software tools used in programming and development. I understood how Python, Jupyter Notebook, and Git help in writing programs, executing code, and managing project files.
+
+### 3. Python Installation
+I installed Python, which is a popular programming language used in Artificial Intelligence, Data Science, and automation. I learned how to check the Python version and execute basic Python programs.
+
+### 4. Jupyter Notebook Installation
+I installed Jupyter Notebook to write and execute Python programs in an interactive environment. I created a new notebook and tested it using simple print statements and mathematical operations.
+
+### 5. Git Installation
+I installed Git, a version control tool used to track changes in project files. I learned its importance in managing code and maintaining project history.
+
+### 6. Environment Verification
+After installation, I checked whether Python, Jupyter Notebook, and Git were working correctly by using version-checking commands. I also executed a simple Python program to verify the setup.
+
+### 7. Learning Outcome
+I gained practical knowledge of installing and configuring programming tools. I understood the basic purpose of Python, Jupyter Notebook, and Git and prepared my computer for future programming activities.
+
+### 8. Conclusion
+Day 2 helped me establish a basic programming environment and gain confidence in using essential software tools for upcoming technical tasks.
