@@ -1,0 +1,39 @@
+# Day 4 – Conditional Statements and Loops in Python
+
+### 1. Introduction
+On Day 4 of Challenge 61 – MATLAB and Simulink Student Competitions, organized by MathWorks, I focused on learning conditional statements and looping concepts in Python. The main objective was to understand how programs make decisions and repeat instructions based on given conditions.
+
+### 2. Understanding Conditional Statements
+I learned about conditional statements, which are used to make decisions in Python based on specific conditions. I studied the following statements:
+- **if:** Executes a block of code when a condition is true.
+- **if-else:** Executes different blocks of code depending on whether a condition is true or false.
+- **if-elif-else:** Checks multiple conditions and executes the appropriate block.
+
+### 3. Understanding Looping Statements
+I learned how loops are used to execute a set of instructions repeatedly. I studied two important types of loops:
+- **for loop:** Used to repeat instructions for a specific number of times.
+- **while loop:** Repeats instructions as long as the given condition remains true.
+
+### 4. Practical Programming Exercises
+I practised writing and executing Python programs using conditional statements and loops. The exercises included:
+- Checking whether a number is positive, negative, or zero.
+- Finding the largest of two numbers.
+- Checking whether a student has passed or failed based on marks.
+- Printing the multiplication table of a given number.
+- Calculating the sum of the first 10 natural numbers.
+
+### 5. Understanding Program Execution
+I learned how Python checks conditions and executes instructions step by step. I also understood how loops control repeated execution and how the `range()` function is used with for loops.
+
+### 6. Skills Developed
+- Understanding conditional statements.
+- Applying if, if-else, and if-elif-else.
+- Using for and while loops.
+- Solving basic programming problems.
+- Improving logical thinking and problem-solving skills.
+
+### 7. Learning Outcome
+Day 4 helped me understand how to control the flow of a Python program using conditions and loops. I gained practical experience in developing programs that make decisions and perform repeated operations.
+
+### 8. Conclusion
+Day 4 improved my programming knowledge through conditional statements and looping exercises. These concepts helped me develop logical thinking and prepared me for more advanced programming activities.
