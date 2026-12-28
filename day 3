@@ -1,0 +1,43 @@
+# Day 3 – Python Programming Basics
+
+### 1. Introduction
+On Day 3 of Challenge 61 – MATLAB and Simulink Student Competitions, organized by MathWorks, I focused on learning the fundamental concepts of Python programming. The main objective was to understand how Python programs are written and executed.
+
+### 2. Understanding Variables
+I learned about variables and how they are used to store data in Python. I understood how to assign values to variables and use them in different operations. I practised creating variables to store names, ages, marks, and other values.
+
+### 3. Understanding Data Types
+I studied the different data types available in Python, including:
+- **Integer (int):** Used to store whole numbers.
+- **Float:** Used to store decimal numbers.
+- **String (str):** Used to store text.
+- **Boolean (bool):** Used to represent True or False values.
+
+I also practised identifying data types using the `type()` function.
+
+### 4. Input and Output Statements
+I learned how to receive information from users using the `input()` function and display results using the `print()` statement. I practised writing programs that accept user details and display the entered information.
+
+### 5. Performing Mathematical Operations
+I practised basic arithmetic operations such as addition, subtraction, multiplication, and division using Python. I also learned how to use variables to perform calculations and display the results.
+
+### 6. Practical Programming Exercises
+I created and executed simple Python programs, including:
+- Displaying personal information.
+- Adding two numbers.
+- Calculating the average of marks.
+- Finding the area of a rectangle.
+- Identifying the data type of a variable.
+
+### 7. Skills Developed
+- Understanding Python variables and data types.
+- Using input and output statements.
+- Performing mathematical operations.
+- Writing and executing simple Python programs.
+- Improving basic programming and problem-solving skills.
+
+### 8. Learning Outcome
+Day 3 helped me understand the basic structure of Python programming. I gained practical experience in creating variables, handling different data types, accepting user input, displaying output, and performing calculations.
+
+### 9. Conclusion
+Day 3 provided a strong foundation in Python programming through practical exercises. It improved my confidence in writing and executing simple programs and prepared me for conditional statements and looping concepts.
